@@ -1,0 +1,90 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+  background: url('images/background.gif') no-repeat center center fixed;
+  background-size: 100% 100%;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+h1 {
+  color: #fff;
+  text-shadow: 2px 2px 4px #000;
+  margin-bottom: 5px;
+  text-align: center;
+}
+
+#playerName, #attempts {
+  color: #ffeb3b;
+  font-size: 18px;
+  text-align: center;
+  text-shadow: 1px 1px 3px #000;
+}
+
+#slot-machine {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-template-rows: repeat(3, 100px);
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.slot {
+  width: 100px;
+  height: 100px;
+  background-color: #222;
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.slot img {
+  max-width: 80px;
+  max-height: 80px;
+  transition: transform 0.3s;
+}
+
+#spinButton {
+  padding: 10px 20px;
+  font-size: 18px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: #ff9800;
+  color: #fff;
+  transition: background 0.3s;
+}
+
+#spinButton:hover {
+  background-color: #e68900;
+}
+
+#message {
+  margin-top: 20px;
+  color: #fff;
+  font-size: 18px;
+  text-align: center;
+  text-shadow: 1px 1px 3px #000;
+}
+
+@media (max-width: 500px) {
+  #slot-machine {
+    grid-template-columns: repeat(3, 70px);
+    grid-template-rows: repeat(3, 70px);
+  }
+  .slot img {
+    max-width: 60px;
+    max-height: 60px;
+  }
+  #spinButton {
+    font-size: 16px;
+    padding: 8px 16px;
+  }
+}
